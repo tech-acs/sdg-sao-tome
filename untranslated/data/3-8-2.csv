@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Sao Tome and Principe - Inquerito Orcamento Familiar 2017,SH_XPD_EARN10,678,PT,2024-12-03T00:00:00,2017,0.86
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Sao Tome and Principe - Inquerito Orcamento Familiar 2017,SH_XPD_EARN10,678,PT,2024-12-03T00:00:00,2017,4.83
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Sao Tome and Principe - Inquerito Orcamento Familiar 2017,SH_XPD_EARN25,678,PT,2024-12-03T00:00:00,2017,0.1
+2017,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Sao Tome and Principe - Inquerito Orcamento Familiar 2017,SH_XPD_EARN25,678,PT,2024-12-03T00:00:00,2017,1.15

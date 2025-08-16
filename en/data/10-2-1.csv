@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,Based on data from IOF. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,678,B50,PT,2025-08-11T00:00:00,2017,10.5
+2010,A,0,Based on data from IOF. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,678,B50,PT,2025-08-11T00:00:00,2017,8.5
+2017,A,0,Based on data from IOF. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,678,B50,PT,2025-08-11T00:00:00,2017,12.9

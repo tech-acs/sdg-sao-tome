@@ -1,0 +1,41 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,8.3
+2006,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,12.5
+2007,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,19.5
+2008,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,70.0
+2009,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,80.0
+2010,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,57.0
+2011,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,64.0
+2012,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,70.0
+2015,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,79.0
+2016,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,92.0
+2017,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,93.0
+2018,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,93.0
+2019,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,94.0
+2020,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,94.0
+2021,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,94.0
+2022,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,96.0
+2023,A,0,Autoridade Geral de Regulação,IT_MOB_2GNTWK,678,PT,2025-03-06T00:00:00,2023,Estimate,97.0
+2012,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,2.0
+2014,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,13.0
+2015,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,19.0
+2016,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,70.0
+2017,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,93.0
+2018,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,93.0
+2019,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,94.0
+2020,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,94.0
+2021,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,94.0
+2022,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,95.0
+2023,A,0,Autoridade Geral de Regulação,IT_MOB_3GNTWK,678,PT,2025-03-06T00:00:00,2023,Autoridade Geral de Regulação,96.0
+2015,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2016,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2017,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2018,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2019,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2020,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2021,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2022,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2023,A,0,Autoridade Geral de Regulação,IT_MOB_4GNTWK,678,PT,2025-03-06T00:00:00,2023,we don't have the technology LTE/WIMAX Mobile in São Tome and Principe.,0.0
+2021,A,0,Autoridade Geral de Regulação,IT_MOB_5GNTWK,678,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2022,A,0,Autoridade Geral de Regulação,IT_MOB_5GNTWK,678,PT,2025-03-08T00:00:00,2023,Data not available,0.0
+2023,A,0,Autoridade Geral de Regulação,IT_MOB_5GNTWK,678,PT,2025-03-08T00:00:00,2023,Data not available,0.0

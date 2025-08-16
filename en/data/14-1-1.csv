@@ -1,0 +1,118 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,CUST_BREAKDOWN,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,CUST_BREAKDOWN_LB,Value
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,96.67498
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,93.24861
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,96.24233
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,95.74627
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,97.15536
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,1163.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,1174.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,1255.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,1283.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,1332.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,876.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,744.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,673.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,553.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,472.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C120,None,T,2024-05-16T00:00:00,2010-2022,Cameroon,387.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C178,None,T,2024-05-16T00:00:00,2010-2022,Congo,2.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C178,None,T,2024-05-16T00:00:00,2010-2022,Congo,6.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C178,None,T,2024-05-16T00:00:00,2010-2022,Congo,25.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C178,None,T,2024-05-16T00:00:00,2010-2022,Congo,30.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,49.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,137.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,111.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,121.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,110.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C226,None,T,2024-05-16T00:00:00,2010-2022,Equatorial Guinea,123.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C24,None,T,2024-05-16T00:00:00,2010-2022,Angola,2.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C24,None,T,2024-05-16T00:00:00,2010-2022,Angola,1.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C24,None,T,2024-05-16T00:00:00,2010-2022,Angola,1.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C24,None,T,2024-05-16T00:00:00,2010-2022,Angola,5.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,181.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,234.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,400.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,559.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,682.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C266,None,T,2024-05-16T00:00:00,2010-2022,Gabon,748.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,1.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,2.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,6.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,5.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,4.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C288,None,T,2024-05-16T00:00:00,2010-2022,Ghana,5.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,7.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,5.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,8.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,6.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,5.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C384,None,T,2024-05-16T00:00:00,2010-2022,Côte d'Ivoire,4.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,43.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,33.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,27.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,24.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,19.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C566,None,T,2024-05-16T00:00:00,2010-2022,Nigeria,16.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C678,None,T,2024-05-16T00:00:00,2010-2022,Sao Tome and Principe,16.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C678,None,T,2024-05-16T00:00:00,2010-2022,Sao Tome and Principe,24.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C678,None,T,2024-05-16T00:00:00,2010-2022,Sao Tome and Principe,7.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C678,None,T,2024-05-16T00:00:00,2010-2022,Sao Tome and Principe,11.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C678,None,T,2024-05-16T00:00:00,2010-2022,Sao Tome and Principe,7.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,5.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,4.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,3.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,3.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,2.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C76,None,T,2024-05-16T00:00:00,2010-2022,Brazil,2.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C840,None,T,2024-05-16T00:00:00,2010-2022,United States of America,1.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_BV,678,C840,None,T,2024-05-16T00:00:00,2010-2022,United States of America,1.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1203.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1259.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1304.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1340.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1371.0
+2022,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_EXP,678,None,None,T,2024-05-16T00:00:00,2010-2022,,1396.0
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,3.40815
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,6.75139
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,3.75767
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,4.32836
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OP,678,None,None,PT,2024-05-16T00:00:00,2010-2021,,2.84464
+2017,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,41.0
+2018,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,85.0
+2019,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,49.0
+2020,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,58.0
+2021,A,0,"Global Model for Monitoring Marine Litter, Center for Ocean-Atmospheric Prediction Studies (COAPS)",EN_MAR_BEALIT_OV,678,None,None,T,2024-05-16T00:00:00,2010-2021,,39.0
+2016,A,0,"Plastic Pollution (MLW, MDMAP, ICC)",EN_MAR_BEALIT_PUSA,678,None,None,NUM_ITEMS_PER_100M2,2025-05-13T00:00:00,2016,,5.0
+2018,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_E,PT,2024-06-12T00:00:00,2022,,0.40658
+2019,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_E,PT,2024-06-12T00:00:00,2022,,0.3374
+2020,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_E,PT,2024-06-12T00:00:00,2022,,0.11835
+2021,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_E,PT,2024-06-12T00:00:00,2022,,0.5211
+2022,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_E,PT,2024-06-12T00:00:00,2022,,1.44905
+2018,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_H,PT,2024-06-12T00:00:00,2022,,4.7892
+2019,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_H,PT,2024-06-12T00:00:00,2022,,5.03401
+2020,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_H,PT,2024-06-12T00:00:00,2022,,8.97904
+2021,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_H,PT,2024-06-12T00:00:00,2022,,11.54562
+2022,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_H,PT,2024-06-12T00:00:00,2022,,13.72541
+2018,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_M,PT,2024-06-12T00:00:00,2022,,6.79957
+2019,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_M,PT,2024-06-12T00:00:00,2022,,7.35783
+2020,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_M,PT,2024-06-12T00:00:00,2022,,11.10182
+2021,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_M,PT,2024-06-12T00:00:00,2022,,8.10897
+2022,D,0,World Environment Situation Room,EN_MAR_CHLANM,678,None,FCC_M,PT,2024-06-12T00:00:00,2022,,10.32708
+2005,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,5.22925
+2006,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.57975
+2007,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.76477
+2008,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.18422
+2009,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,2.83117
+2010,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,0.69915
+2011,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,0.83674
+2012,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.56263
+2013,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,2.34003
+2014,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,3.0801
+2015,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,2.49388
+2016,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,0.50071
+2017,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,2.51168
+2018,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.5067
+2019,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.14759
+2020,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.05055
+2021,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.10216
+2022,A,0,World Environment Situation Room,EN_MAR_CHLDEV,678,None,None,PT,2024-06-12T00:00:00,2022,,1.22386

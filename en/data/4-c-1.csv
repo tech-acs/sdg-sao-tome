@@ -1,0 +1,68 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,AGG_2_3,PT,2025-03-05T00:00:00,2015,44.59235
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,AGG_2_3,PT,2025-03-05T00:00:00,2015,48.1715
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,AGG_2_3,PT,2025-03-05T00:00:00,2015,36.39775
+2002,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,54.8913
+2010,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,38.18182
+2011,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,37.10145
+2012,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,35.44974
+2013,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,26.82927
+2014,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,18.84368
+2015,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,28.24773
+2016,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,19.78417
+2019,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_02,PT,2025-03-05T00:00:00,2019,27.36983
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,48.10225
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,32.75547
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,31.2
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,33.01708
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,34.35115
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,31.09541
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_1,PT,2025-03-05T00:00:00,2017,27.40989
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_2,PT,2025-03-05T00:00:00,2016,37.5969
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_2,PT,2025-03-05T00:00:00,2016,34.48276
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_2,PT,2025-03-05T00:00:00,2016,20.21605
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,None,ISCED11_3,PT,2025-03-05T00:00:00,2011,87.05882
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,AGG_2_3,PT,2025-03-05T00:00:00,2015,49.16667
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,AGG_2_3,PT,2025-03-05T00:00:00,2015,82.91667
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,AGG_2_3,PT,2025-03-05T00:00:00,2015,56.94444
+2002,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,53.48837
+2010,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,36.65595
+2011,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,35.58282
+2012,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,35.79545
+2013,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,27.03412
+2014,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,19.39954
+2015,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,28.52564
+2019,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_02,PT,2025-03-05T00:00:00,2019,28.18697
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,49.36306
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,36.02694
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,32.09677
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,33.89262
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,35.75639
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,35.623
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_1,PT,2025-03-05T00:00:00,2017,31.75573
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_2,PT,2025-03-05T00:00:00,2016,41.74757
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_2,PT,2025-03-05T00:00:00,2016,37.22628
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_2,PT,2025-03-05T00:00:00,2016,18.05556
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,F,ISCED11_3,PT,2025-03-05T00:00:00,2011,94.11765
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,AGG_2_3,PT,2025-03-05T00:00:00,2015,43.45114
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,AGG_2_3,PT,2025-03-05T00:00:00,2015,33.09222
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,AGG_2_3,PT,2025-03-05T00:00:00,2015,25.92068
+2002,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,75.0
+2010,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,63.15789
+2011,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,63.15789
+2012,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,30.76923
+2013,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,24.13793
+2014,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,11.76471
+2015,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,23.68421
+2019,A,0,Source: UIS Dynamic Template based on Boletim Estatistico 2018/2019 (https://www.ine.st/index.php/component/phocadownload/file/936-boletim-estatistico-2018-2019) Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_02,PT,2025-03-05T00:00:00,2019,13.95349
+2009,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,46.90799
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,28.88446
+2013,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,30.09901
+2014,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,31.87773
+2015,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,32.59804
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,25.49407
+2017,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_1,PT,2025-03-05T00:00:00,2017,22.11896
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_2,PT,2025-03-05T00:00:00,2016,36.56174
+2012,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_2,PT,2025-03-05T00:00:00,2016,33.50649
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_2,PT,2025-03-05T00:00:00,2016,21.2963
+2011,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_TRA_GRDL,678,M,ISCED11_3,PT,2025-03-05T00:00:00,2011,85.29412

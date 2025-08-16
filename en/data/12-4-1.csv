@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministère des Travaux Publics, de l’Infrastructure, des Ressources Naturelles et l’Environnement / Ministère de l'Environement",SG_HAZ_CMRBASEL,678,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,"Ministère des Travaux Publics, de l’Infrastructure, des Ressources Naturelles et l’Environnement / Ministère de l'Environement",SG_HAZ_CMRBASEL,678,PT,2025-03-21T00:00:00,2020-2024,20.0
+2025,A,0,"Ministère des Travaux Publics, de l’Infrastructure, des Ressources Naturelles et l’Environnement / Ministère de l'Environement",SG_HAZ_CMRBASEL,678,PT,2025-03-21T00:00:00,2020-2024,40.0
+2020,A,0,"Department of Waste and Environmental Quality, General Directorate of Environment and Climate Action",SG_HAZ_CMRMNMT,678,PT,2025-03-25T00:00:00,2020-2024,33.33
+2025,A,0,"Department of Waste and Environmental Quality, General Directorate of Environment and Climate Action",SG_HAZ_CMRMNMT,678,PT,2025-03-25T00:00:00,2020-2024,33.33
+2015,A,0,Direção Geral do Ambiente,SG_HAZ_CMRMNTRL,678,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Direção Geral do Ambiente,SG_HAZ_CMRMNTRL,678,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Direção Geral do Ambiente,SG_HAZ_CMRMNTRL,678,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,Direction Générale de l’Environnement,SG_HAZ_CMRROTDAM,678,PT,2025-03-21T00:00:00,2020-2024,10.0
+2020,A,0,Direction Générale de l’Environnement,SG_HAZ_CMRROTDAM,678,PT,2025-03-21T00:00:00,2020-2024,83.0
+2025,A,0,Direction Générale de l’Environnement,SG_HAZ_CMRROTDAM,678,PT,2025-03-21T00:00:00,2020-2024,80.33
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,678,PT,2025-03-21T00:00:00,2020-2024,33.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,678,PT,2025-03-21T00:00:00,2020-2024,63.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,678,PT,2025-03-21T00:00:00,2020-2024,40.0
